@@ -32,9 +32,9 @@ View (klik Simpan) -> Controller.handleSave() -> Model.addCharacter()
 -> Controller.refreshList() -> View (kartu dan bar status diperbarui)
 
 ## Screenshot
-![Aplikasi kosong](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
-![Aplikasi berisi data](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
-![Pesan error validasi](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
+![Aplikasi kosong] c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg
+![Aplikasi berisi data] c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg
+![Pesan error validasi] c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg
 
 ## Bukti Model Bersih
 Perintah: grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
