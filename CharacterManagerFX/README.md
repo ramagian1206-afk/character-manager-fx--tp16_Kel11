@@ -32,9 +32,9 @@ View (klik Simpan) -> Controller.handleSave() -> Model.addCharacter()
 -> Controller.refreshList() -> View (kartu dan bar status diperbarui)
 
 ## Screenshot
-![Aplikasi kosong](docs/01-kosong.png)
-![Aplikasi berisi data](docs/02-data.png)
-![Pesan error validasi](docs/03-error.png)
+![Aplikasi kosong](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
+![Aplikasi berisi data](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
+![Pesan error validasi](c:\Users\Admin\Downloads\WhatsApp Image 2026-12-14 at 14.39.40.jpeg)
 
 ## Bukti Model Bersih
 Perintah: grep -rn "javafx\|javax.swing" src/main/java/com/unpri/charactermanager/model
@@ -51,9 +51,13 @@ Hasil: (kosong)
 ## Kolaborasi Git
 - Merge strategy: [Squash and merge / Merge commit]
 - Pull Request yang sudah merged:
-  - [PR #1 judul](url)
-  - [PR #2 judul](url)
-  - [PR #3 judul](url)
+  - [PR feature/model- #4
+](https://github.com/ramagian1206-afk/character-manager-fx--tp16_Kel11/pull/4)
+  - [PR commitpenambahan feature/viuew](https://github.com/ramagian1206-afk/character-manager-fx--tp16_Kel11/pull/3)
+  - [PR cotrroller- #2
+](https://github.com/ramagian1206-afk/character-manager-fx--tp16_Kel11/pull/2)
+- [PR feat(model): implement core model package and Maven configuration- #1
+] (https://github.com/ramagian1206-afk/character-manager-fx--tp16_Kel11/pull/1)
 
 ## Pembagian Kerja (jika kelompok 2 orang, tulis perangkapan peran)
 1. Model Manager (feature/model)
@@ -66,6 +70,6 @@ Merancang tata letak antarmuka pengguna di CharacterView.fxml menggunakan Scene 
 Mengonfigurasi pom.xml, membangun titik masuk aplikasi (CharacterManagerApp.java), serta menulis alur penghubung di CharacterController.java untuk menangkap input pengguna, memvalidasi format dasar (trim(), NumberFormatException), memanggil Model, dan memperbarui tampilan layar.
 
 ## Analisis Individu (Google Docs, Bagian E di AP22)
-- [Nama 1]: [link]
-- [Nama 2]: [link]
-- [Nama 3]: [link]
+- [Rahmat Hinsah Surya Putra]: [https://docs.google.com/document/d/1xb-L8tUCxxDqM9Qh7sj7grKYiAKiTn7lO5iRwgamd4o/edit?usp=sharing]
+- [Royson Fajar Simatupang]: [https://docs.google.com/document/d/1OwLCThR9cPR8rjZLZafJhojTlPpuu6UPS0dAjL-j82M/edit?usp=sharing]
+- [Abida Nuraini]: [https://docs.google.com/document/d/13663UsttrOcAAF6mryOfZB5eP1RiSXPolwvxImYAciI/edit?usp=sharing]
