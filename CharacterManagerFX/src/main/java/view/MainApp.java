@@ -1,3 +1,4 @@
+
 package view;
 
 import javafx.application.Application;
@@ -10,16 +11,23 @@ public class MainApp extends Application {
 
     @Override
     public void start(Stage primaryStage) throws Exception {
-        FXMLLoader loader = new FXMLLoader(getClass().getResource("/main_view.fxml"));
+
+        FXMLLoader loader = new FXMLLoader(
+                getClass().getResource("/CharacterView.fxml")
+        );
+
         Parent root = loader.load();
 
-        Scene scene = new Scene(root, 780, 520);
-        scene.getStylesheets().add(getClass().getResource("/style.css").toExternalForm());
+        Scene scene = new Scene(root, 900, 650);
 
-        primaryStage.setTitle("Character Manager FX - Kelompok 11");
+        scene.getStylesheets().add(
+                getClass().getResource("/style.css").toExternalForm()
+        );
+
+        primaryStage.setTitle("RPG Character Manager - TP19");
         primaryStage.setScene(scene);
-        primaryStage.setMinWidth(700);
-        primaryStage.setMinHeight(480);
+        primaryStage.setMinWidth(750);
+        primaryStage.setMinHeight(550);
         primaryStage.show();
     }
 
